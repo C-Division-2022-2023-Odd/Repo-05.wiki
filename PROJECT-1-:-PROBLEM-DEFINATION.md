@@ -10,14 +10,14 @@
 * EMAIL: 01fe22bbt028@kletech.ac.in
 
 3. * NAME: SUSHRUT R VASTARAD 
-* ROLL NO. : 3
-* USERNAME: 
-* EMAIL: 
+* ROLL NO. : 354
+* USERNAME: SUSHRUT VASTARAD
+* EMAIL: 01fe22bcv012@kletech.ac.in 
 
 4. * NAME: VARNIKA BADAMI 
-* ROLL NO :3 
-* USERNAME : 
-* EMAIL : 
+* ROLL NO :360
+* USERNAME :varnikakletech 
+* EMAIL :01fe22bbt025@kletech.ac.in
 
 
 
