@@ -4,7 +4,7 @@
 * EMAIL : 01fe22bar@kletech.ac.in
 
 
-2. * NAME : SPOORTHI 
+2. * NAME : SPOORTHI MALAGATTI 
 * ROLL NO. : 
 * USERNAME : 
 * EMAIL: 
@@ -14,11 +14,16 @@
 * USERNAME: 
 * EMAIL: 
 
-4. * NAME: 
+4. * NAME: VARNIKA BADAMI 
 * ROLL NO : 
 * USERNAME : 
 * EMAIL : 
 
+
+
+
+
+![](https://nevonprojects.com/wp-content/uploads/2022/05/Solar-scarecrow-front.jpg)
 
 
  
