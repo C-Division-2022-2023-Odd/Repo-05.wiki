@@ -4,7 +4,7 @@
 * EMAIL : 01fe22bar@kletech.ac.in
 
 
-2. * NAME : SPOORTHI MALAGATTI 
+2. * NAME : SPOORTI MALAGATTI 
 * ROLL NO. : 363
 * USERNAME : 01fe22bbt028
 * EMAIL: 01fe22bbt028@kletech.ac.in
