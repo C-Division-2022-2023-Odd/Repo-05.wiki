@@ -3,12 +3,12 @@
 |   1     |JUMPERD WIRES,AURDINO,MOTOR,ULTASONIC CENSOR,SOLAR PANNEL.|GEARS,ALLUMINIUM SHEETS,DRUMS,DRUMSTICKS| to convert the rotary motion of the motor into the reciprocating motion of flapping hands. | TO DETECT AND SCARE AWAY THE CROWSAND BIRDS AND PROTECT THE CROPS AND FRUITS   |347 | ASHWIN.TELANG  |https://nevonprojects.com/solar-scarecrow-project/|
 |   2     |                               |                               |                 |        |       |     | https://ir.kiu.ac.ug/bitstream/20.500.12306/2261/1/DESIGN%20AND%20CONSTRUCTION%20OF%20AN%20AUTOMATIC%20BIRD.pdf   |
 |   3   |                               |                                |                 |       |        |     |https://www.youtube.com/watch?v=v24FfE3Yz-o    |
-|   4    | JUMPERD WIRES,AURDINO,MOTOR,ULTASONIC CENSOR,SOLAR PANNEL. |GEARS,ALLUMINIUM SHEETS,DRUMS,DRUMSTICKS|to convert the rotary motion of the motor into the reciprocating motion of flapping hands. | TO DETECT AND SCARE AWAY THE CROWSAND BIRDS AND PROTECT THE CROPS AND FRUITS |360    |varnika Badami   |
-|   5     |                               |                                |                 |       |        |     |    |
-|    6    |                               |                                |                 |       |        |     |    |
-|    7    |                               |                                |                 |       |        |     |    |
-|     8   |                               |                                |                 |       |        |     |    |
-|     9   |                               |                                |                 |       |        |     |    |
+|   4    | JUMPERD WIRES,AURDINO,MOTOR,ULTASONIC CENSOR,SOLAR PANNEL. |GEARS,ALLUMINIUM SHEETS,DRUMS,DRUMSTICKS|to convert the rotary motion of the motor into the reciprocating motion of flapping hands. | TO DETECT AND SCARE AWAY THE CROWSAND BIRDS AND PROTECT THE CROPS AND FRUITS |360    |varnika Badami   |https://www.youtube.com/watch?v=7FzDVxl-XQM|
+|   5     |                               |                                |                 |       |        |     |https://www.youtube.com/watch?v=BknTlSw71_8    |
+|    6    |                               |                                |                 |       |        |     |  https://www.youtube.com/watch?v=JhJi_ozUb6k  |
+|    7    | JUMPERD WIRES,AURDINO,MOTOR,ULTASONIC CENSOR,SOLAR PANNE|GEARS,ALLUMINIUM SHEETS,DRUMS,DRUMSTICKS|to convert the rotary motion of the motor into the reciprocating motion of flapping hands.|TO DETECT AND SCARE AWAY THE CROWSAND BIRDS AND PROTECT THE CROPS AND FRUITS | 363 | SPOORTI MALAGATTI    |https://www.youtube.com/watch?v=X3mqwi-8XrU|
+|     8   |                               |                                |                 |       |        |     | https://www.youtube.com/watch?v=iEi0jfGI_rg   |
+|     9   |                               |                                |                 |       |        |     |https://www.popularmechanics.com/home/lawn-garden/how-to/a4682/4334347/   |
 |      10  |                               |                                |                 |       |        |     |    |
 |     11   |                               |                                |                 |       |        |     |    |
 |  12      |                               |                                |                 |       |        |     |    |
