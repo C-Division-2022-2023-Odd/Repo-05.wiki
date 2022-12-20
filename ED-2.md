@@ -17,3 +17,14 @@
 |   4    |SOUND|BEPPER|BURGLAR ALARM|DRUM|SPEAKERS| 
 |    5  | GEAR |SPROCKET|BEVEL|HELICAL|SCREW| 
 |    6   | LIGHT|LED|CORN LAMP|SODIUM BULB|FLUORESCENT| 
+
+
+
+
+                                                     FUNCTION TREE 
+
+![White Minimalist White Team Organization List Graph (2)](https://user-images.githubusercontent.com/119506596/208587432-5a874b8d-8cb2-40fb-a689-e89f9dca46b5.png)
+
+
+
+
