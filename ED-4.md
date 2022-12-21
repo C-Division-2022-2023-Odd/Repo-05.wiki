@@ -12,3 +12,7 @@
 |SPATIAL| YES| YES| -|
 |DATA| YES| YES| -|
 |MATERIAL| YES| YES| -|
+
+
+
+
