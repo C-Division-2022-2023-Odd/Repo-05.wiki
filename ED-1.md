@@ -19,4 +19,9 @@
 |17       |WEIGHT OF THE MACHINE        | 10/15 KG         |        |         |   YES        |
 | 18      |REQUIRE CHARGING MODE        |NO IT IS COMPLETELY SOLAR POWERED      |        |   YES      |           |
 |19       |DOES IT HAVE A BATTERY BACKUP        | YES        |   YES     |         |           |
-|20       | DOES IT HARMS ANIMALS       |NO IT IS JUST TO SCARE AWAY        |        |  YES       |           |
+|20       | DOES IT HARMS ANIMALS       |NO IT IS JUST TO SCARE AWAY        |        |  YES       |           | 
+
+
+                                                                    PROBLEM DEFINATION 
+
+BUILDING A MOTORISED SCARECROW TO SCARE AWAY THE CROWS WITHOUT ANY HUMAN EFFORT . THE MODEL USES SUSTAINABLE ENERGY AND TO BUILD THIS MODEL COST IS 5000 RS.
