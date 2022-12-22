@@ -25,18 +25,18 @@
                                            Task 3 : Justification for the scores given					
 |DESIGHN NUMBER|OBJECTIVE|SCORE ALLOCATED|JUSTIFICATION FOR THE SCORE|
 |--------------|---------|---------------|---------------------------|
-|DESIGHN 1     |SAFETY   |6              |SPRING MECHANISM CAN CAUSE HEAVY INJURIES|
-|               |EASE OF USE|0            |IT IS DIFFICULT TO RELOAD THE SPRING     |
+|DESIGHN 1     |SAFETY   |6              |heavy frequency CAN CAUSE HEAVY INJURIES to the brains of birds|
+|               |EASE OF USE|0            |it is heavy     |
 |              |PROBABILITY|1            |IT IS HUGE IN SIZE                       |
 |               |USE OF STANDARD PARTS|2  |IT IS WIDELY AVALIABLE                   |
 |               |COST     |4              |ITEAMS ARE CHEAP AND WIDELY AVALIABLE    |
-|DESIGHN 2     |SAFET|6|ITS PACKED MECHANISM SO ITS SAFE TO USE|
+|DESIGHN 2     |SAFE|6|it is made up of light aluminium so doesn't harm birds |
 |              |EASE OF USE|10|HEAVY MAN POWER IS NOT NEEDED FOR OPERRATION|
 |              |PROBABILITY|0|IT IS HEAVY |
 |              |USE OF STANDARD PARTS|2|SPARE PARTS ARE WIDELY AVAILABLE|
 |              |COST     |4|ITEAMS ARE VERY CHEAP AND AFFORDABLE|
-|DESIGHN 3      |SAFETY   |3|WHILE RELOADING THE ODEL CAN GET DAMEGED DUE TO MIS FUNCTION|
-|               |EASE OF USE|5|IT IS VERY DIFFICULT TO PULL UP THE MECHANISM AND RELOAD|
+|DESIGHN 3      |SAFETY   |3|properllers are sharp and can cause heavy injuries|
+|               |EASE OF USE|5|human power is needed|
 |               |PROBABILITY|2|IT IS VERY HUGE AND HEAVY|
 |               |USE OF STANDARD PARTS|2|ITEAM ARE VERY CHEAP AND AFFORDABLE|
 |              |COST     |4|IT IS CHEAP AS PARTS ARE AVLIABLE EASILY|
