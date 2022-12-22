@@ -11,7 +11,7 @@
                                                  MORPHOLOGICAL CHART 
 |SL NO.|SUBFUNCTIONS |MEANS 1 |MEANS 2|MEANS 3 |MEANS 4 |
 |------|-------------|---------|-------|--------|--------|
-|   1    |CENSOR|ULTRASONIC CENSOR ![image](https://user-images.githubusercontent.com/119506596/209099704-ef33abae-f0ae-4820-b6c0-9c14103493e3.png)| PIR CENSOR|MOTION CENSOR|IR CENSOR| 
+|   1    |CENSOR|ULTRASONIC CENSOR ![image](https://user-images.githubusercontent.com/119506596/209099704-ef33abae-f0ae-4820-b6c0-9c14103493e3.png)| PIR CENSOR ![image](https://user-images.githubusercontent.com/119615183/209100215-fd8ecc08-1d20-44ec-8959-235f673751d4.png)|MOTION CENSOR![image](https://user-images.githubusercontent.com/119615183/209100785-ab80deaf-b3e1-47b2-9240-0c59a2f73afa.png)|IR CENSOR![image](https://user-images.githubusercontent.com/119615183/209101118-1b64829c-106d-49b7-8f27-6f72012c09bd.png)|
 |   2    |MOTOR| DC MOTOR|GEARED MOTORS|SERIES MOTORS|PMDC MOTORS| 
 |   3    |BODY|ALUMINIUM ALLOY|WOOD|STEEL RODS|BAMBOO| 
 |   4    |SOUND|BEPPER|BURGLAR ALARM|DRUM|SPEAKERS| 
