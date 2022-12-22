@@ -25,4 +25,7 @@
 | DATA| -| -| -|
 | MATERIAL| -| -| -| 
 
-![IMG_20221222_133409](https://user-images.githubusercontent.com/119506596/209087525-e4a3f037-2632-4918-8428-519f7905ce4b.jpg)
+![IMG_20221222_133409](https://user-images.githubusercontent.com/119506596/209087525-e4a3f037-2632-4918-8428-519f7905ce4b.jpg) 
+![IMG_20221222_133350](https://user-images.githubusercontent.com/119506596/209087752-22930c10-02bf-4231-8d0c-939451b9b09a.jpg)
+![IMG_20221222_133344](https://user-images.githubusercontent.com/119506596/209087834-08652905-9a1b-4e84-aa4c-9ea670aafc03.jpg)
+
