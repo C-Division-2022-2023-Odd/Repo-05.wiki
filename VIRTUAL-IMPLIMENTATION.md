@@ -36,6 +36,10 @@
   
 ![Autodesk Inventor Professional 2021 23-01-2023 20_50_13](https://user-images.githubusercontent.com/119506596/214083609-7c0f3008-9637-40ef-96f6-3b70bc9ff304.png)
 
+6)FAN/PROPELLER
+![image](https://user-images.githubusercontent.com/119615183/214098049-23a9601c-200a-46e9-bee7-4f4c37494a1c.png)
+
+
 
                                                                   CIRCUIT DIAGRAM 
 
