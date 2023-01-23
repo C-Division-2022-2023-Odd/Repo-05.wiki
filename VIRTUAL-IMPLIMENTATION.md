@@ -39,6 +39,9 @@
 6)FAN/PROPELLER
 ![image](https://user-images.githubusercontent.com/119615183/214098049-23a9601c-200a-46e9-bee7-4f4c37494a1c.png)
 
+7)STAND 1&2
+![image](https://user-images.githubusercontent.com/119615183/214099858-f688ebe5-420e-46ad-9dd0-3c91f996ea27.png)
+
 
 
                                                                   CIRCUIT DIAGRAM 
