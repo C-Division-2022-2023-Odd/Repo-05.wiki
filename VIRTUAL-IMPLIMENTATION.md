@@ -42,3 +42,6 @@
                                       
 ![Screenshot_2023-01-23-16-09-29-14_40deb401b9ffe8e1df2f1cc5ba480b12](https://user-images.githubusercontent.com/119506596/214084179-3bed22c3-c60f-40b5-af09-2c7e1fe15c53.jpg)
         
+
+FLOW CHART
+![WhatsApp Image 2023-01-23 at 22 09 12](https://user-images.githubusercontent.com/119615183/214097251-f323d6ef-15e4-40c1-9b8a-8b5906e37844.jpg)
