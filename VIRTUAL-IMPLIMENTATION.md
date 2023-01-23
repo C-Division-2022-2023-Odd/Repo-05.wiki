@@ -18,7 +18,27 @@
 | 14  |BOLTS|STEEL|             |40|_| 
 | 15  |ADAPTOR|12V|PLASTIC| 2|_| 
                                       
-                                                             3D MODELING SUB-SYSTEMS 
+                                                      3D MODELING SUB-SYSTEMS 
+
+1) CHESSY 
+![Autodesk Inventor Professional 2021 23-01-2023 20_49_51](https://user-images.githubusercontent.com/119506596/214082681-98a116e5-5d0c-4ce5-abaf-fe24c19eedd6.png)
+
+2) WHEEL STAND 
+![Autodesk Inventor Professional 2021 23-01-2023 20_49_40](https://user-images.githubusercontent.com/119506596/214082952-2364d556-f40d-4d4d-9286-b75b1307ac0e.png)
+
+3) WHEEL SUPPORT PIN 
+![Autodesk Inventor Professional 2021 23-01-2023 20_49_21](https://user-images.githubusercontent.com/119506596/214083116-53439bee-833e-42ff-a624-97f0a20cb075.png)
+
+4) WHEEL 
+![Autodesk Inventor Professional 2021 23-01-2023 20_49_31](https://user-images.githubusercontent.com/119506596/214083235-5e6b2095-2726-4fc9-803e-cfa59cf26e4e.png)
+
+5) BOTTOM OF DESGIN
+  
+![Autodesk Inventor Professional 2021 23-01-2023 20_50_13](https://user-images.githubusercontent.com/119506596/214083609-7c0f3008-9637-40ef-96f6-3b70bc9ff304.png)
 
 
-                                               
+                                                                  CIRCUIT DIAGRAM 
+
+                                      
+![Screenshot_2023-01-23-16-09-29-14_40deb401b9ffe8e1df2f1cc5ba480b12](https://user-images.githubusercontent.com/119506596/214084179-3bed22c3-c60f-40b5-af09-2c7e1fe15c53.jpg)
+        
