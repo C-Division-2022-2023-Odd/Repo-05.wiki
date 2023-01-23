@@ -42,6 +42,9 @@
 7)STAND 1&2
 ![image](https://user-images.githubusercontent.com/119615183/214099858-f688ebe5-420e-46ad-9dd0-3c91f996ea27.png)
 
+8)shaft 1,2&3
+![image](https://user-images.githubusercontent.com/119615183/214106344-0adff5e8-b507-4c90-b9b6-081c2b78b632.png)
+
 
 
                                                                   CIRCUIT DIAGRAM 
