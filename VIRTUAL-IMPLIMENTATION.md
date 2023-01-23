@@ -20,6 +20,7 @@
                                       
                                                       3D MODELING SUB-SYSTEMS 
 
+                                                       PARTS BY ASHWIN TELANG
 1) CHESSY 
 ![Autodesk Inventor Professional 2021 23-01-2023 20_49_51](https://user-images.githubusercontent.com/119506596/214082681-98a116e5-5d0c-4ce5-abaf-fe24c19eedd6.png)
 
@@ -35,7 +36,9 @@
 5) BOTTOM OF DESGIN
   
 ![Autodesk Inventor Professional 2021 23-01-2023 20_50_13](https://user-images.githubusercontent.com/119506596/214083609-7c0f3008-9637-40ef-96f6-3b70bc9ff304.png)
+                                                      
 
+                                                                 PARTS BY SPOORTHI
 6)FAN/PROPELLER
 ![image](https://user-images.githubusercontent.com/119615183/214098049-23a9601c-200a-46e9-bee7-4f4c37494a1c.png)
 
@@ -48,10 +51,11 @@
 
 
                                                                   CIRCUIT DIAGRAM 
-
+                                                                  BY ASHWIN TELANG
                                       
 ![Screenshot_2023-01-23-16-09-29-14_40deb401b9ffe8e1df2f1cc5ba480b12](https://user-images.githubusercontent.com/119506596/214084179-3bed22c3-c60f-40b5-af09-2c7e1fe15c53.jpg)
         
 
-FLOW CHART
+                                                                      FLOW CHART 
+                                                                      BY VARNIKA
 ![WhatsApp Image 2023-01-23 at 22 09 12](https://user-images.githubusercontent.com/119615183/214097251-f323d6ef-15e4-40c1-9b8a-8b5906e37844.jpg)
