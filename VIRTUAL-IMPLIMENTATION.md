@@ -59,4 +59,5 @@
 
                                                                       FLOW CHART 
                                                                       BY VARNIKA
-![WhatsApp Image 2023-01-23 at 22 09 12](https://user-images.githubusercontent.com/119615183/214097251-f323d6ef-15e4-40c1-9b8a-8b5906e37844.jpg)
+
+![IMG_20230124_103255](https://user-images.githubusercontent.com/119506596/214216017-56a3219b-1a82-42c1-91a3-e7781c2f0738.jpg)
