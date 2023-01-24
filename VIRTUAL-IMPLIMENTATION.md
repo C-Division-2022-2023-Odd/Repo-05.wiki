@@ -1,5 +1,5 @@
                                                                BILL OF MATERIALS 
-                                                                BY ASHWIN TELANG
+                                                                
 |SL NO |PARTS | MATERIAL OF PART | DESCRIPTION OF PART | QUANTITY | FABRICATION PROCESS |
 |------|------|------------------|---------------------|----------|---------------------|
 |1|WHEELS|RUBBER|HIGH FRICTION,ROUGH|4|_|
