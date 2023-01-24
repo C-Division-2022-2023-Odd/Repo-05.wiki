@@ -17,7 +17,7 @@
 |13   |NUTS|STEEL|             |40|_| 
 | 14  |BOLTS|STEEL|             |40|_| 
 | 15  |ADAPTOR|12V|PLASTIC| 2|_| 
-                                      
+|16|BREADBORD|PLASTIC|LARGE TYPE|1|_|                                      
                                                       3D MODELING SUB-SYSTEMS 
 
                                                        PARTS BY ASHWIN TELANG
