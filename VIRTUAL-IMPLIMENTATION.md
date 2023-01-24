@@ -18,9 +18,8 @@
 | 14  |BOLTS|STEEL|             |40|_| 
 | 15  |ADAPTOR|12V|PLASTIC| 2|_| 
 |16|BREADBORD|PLASTIC|LARGE TYPE|1|_|                                      
-                                                      3D MODELING SUB-SYSTEMS 
-
-                                                       PARTS BY ASHWIN TELANG
+                                                      3D MODELING AND BOM 
+                                                       BY ASHWIN TELANG
 1) CHESSY 
 ![Autodesk Inventor Professional 2021 23-01-2023 20_49_51](https://user-images.githubusercontent.com/119506596/214082681-98a116e5-5d0c-4ce5-abaf-fe24c19eedd6.png)
 
@@ -36,13 +35,21 @@
 5) BOTTOM OF DESGIN
   
 ![Autodesk Inventor Professional 2021 23-01-2023 20_50_13](https://user-images.githubusercontent.com/119506596/214083609-7c0f3008-9637-40ef-96f6-3b70bc9ff304.png)
-                                                      
-
-                                                                 PARTS BY SPOORTHI
+                                                                 
+                                                                 
+|SL|PARTS|MATERIAL OF PARTS|DESCRIPTION OF PARTS|QUANTITY|FABRICATION PROCESS|
+|--|-----|-----------------|--------------------|--------|-------------------|
+|1|WHEELS|RUBBER|HIGH FRICTION,ROUGH|4|_|
+| 2|CHESSY|ACRALIC SHEET|(20*20)CM TOUGH|1|CUTTING|                          
+|3|WHEEL SUPPORT PIN|PLASTIC|HARD 22CM|2|_|
+|4|PIN HOLDER|FOAM SHEET|(1*1)INCH HARD|4|_|
+                                                                 3D MODEL AND BOM 
+                                                                  BY SPOORTHI
 6)FAN/PROPELLER
 ![image](https://user-images.githubusercontent.com/119615183/214098049-23a9601c-200a-46e9-bee7-4f4c37494a1c.png)
 
-                                                                PARTS BY SUSHRUT
+                                                                3D MODEL AND BOM
+                                                                  BY SUSHRUT
 7)STAND 1&2
 ![image](https://user-images.githubusercontent.com/119615183/214099858-f688ebe5-420e-46ad-9dd0-3c91f996ea27.png)
 
