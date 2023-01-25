@@ -55,6 +55,10 @@
 
 8)shaft 1,2&3
 ![image](https://user-images.githubusercontent.com/119615183/214106344-0adff5e8-b507-4c90-b9b6-081c2b78b632.png)
+ 
+9)
+![image](https://user-images.githubusercontent.com/119615183/214619617-af309786-832f-4eeb-843b-68afd61291d0.png)
+
 
 
 
