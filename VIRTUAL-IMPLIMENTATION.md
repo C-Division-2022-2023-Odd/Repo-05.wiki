@@ -47,8 +47,10 @@
                                                                   BY SPOORTHI
 6)FAN/PROPELLER
 ![image](https://user-images.githubusercontent.com/119615183/214098049-23a9601c-200a-46e9-bee7-4f4c37494a1c.png)
-7)DRUM PART
-
+7)T-STRUCTURE
+![image](https://user-images.githubusercontent.com/119513719/215414687-78e57757-10ce-4aee-b718-c6bc34e78f9f.png)
+8)DRUM PART
+![image](https://user-images.githubusercontent.com/119513719/215414958-012f54ff-02ad-42ba-940b-a9e76fa72b17.png)
 
                                                                 3D MODEL AND BOM
                                                                   BY SUSHRUT
