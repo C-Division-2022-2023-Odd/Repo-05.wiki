@@ -47,24 +47,27 @@
                                                                   BY SPOORTHI
 6)FAN/PROPELLER
 ![image](https://user-images.githubusercontent.com/119615183/214098049-23a9601c-200a-46e9-bee7-4f4c37494a1c.png)
+7)T-structure 
+![image](https://user-images.githubusercontent.com/119513719/215412663-f678a64d-7e9c-49ce-8739-78d9b2b56e1a.png)
+
 
                                                                 3D MODEL AND BOM
                                                                   BY SUSHRUT
-7)STAND 1&2
+9)STAND 1&2
 ![image](https://user-images.githubusercontent.com/119615183/214099858-f688ebe5-420e-46ad-9dd0-3c91f996ea27.png)
 
-8)shaft 1,2&3
+10)shaft 1,2&3
 ![image](https://user-images.githubusercontent.com/119615183/214106344-0adff5e8-b507-4c90-b9b6-081c2b78b632.png)
  
-9)
+11)
 ![image](https://user-images.githubusercontent.com/119615183/214619617-af309786-832f-4eeb-843b-68afd61291d0.png)
 
-10)
+12)
 ![image](https://user-images.githubusercontent.com/119615183/214632528-56163b60-e244-4ef9-824a-cc4f71fd63c7.png)
 ![image](https://user-images.githubusercontent.com/119615183/214632527-71c7dac0-b300-4d53-987b-5df598c32ab4.png)
 
 
-11)
+13)
 ![image](https://user-images.githubusercontent.com/119615183/214629708-330d6da7-5847-4a44-be7c-c3515e4a4fa8.png)
 ![image](https://user-images.githubusercontent.com/119615183/214629751-1d215585-9aaf-46b3-a15f-4cf58d61e204.png)
 
