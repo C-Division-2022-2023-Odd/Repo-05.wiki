@@ -77,9 +77,15 @@
 
                                                                   CIRCUIT DIAGRAM 
                                                                   BY ASHWIN TELANG
-                                      
+ 1.FINAL CIRCUIT                                    
 ![Screenshot_2023-01-23-16-09-29-14_40deb401b9ffe8e1df2f1cc5ba480b12](https://user-images.githubusercontent.com/119506596/214084179-3bed22c3-c60f-40b5-af09-2c7e1fe15c53.jpg)
-        
+ 
+2. MOTOR CIRCUIT
+![Screenshot (2)](https://user-images.githubusercontent.com/119506596/216244481-8df8c9ea-cf07-42cd-b242-39151ba41f37.png)
+
+3.SENSOR CIRCUIT
+![Screenshot (3)](https://user-images.githubusercontent.com/119506596/216244624-a1f98fdd-f9b8-4f20-9616-b8e292528d0c.png)
+      
 
                                                                       FLOW CHART 
                                                                       BY VARNIKA
