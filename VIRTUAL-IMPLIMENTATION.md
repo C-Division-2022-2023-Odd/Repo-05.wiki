@@ -51,6 +51,9 @@
 ![image](https://user-images.githubusercontent.com/119513719/215414687-78e57757-10ce-4aee-b718-c6bc34e78f9f.png)
 8)DRUM PART
 ![image](https://user-images.githubusercontent.com/119513719/215414958-012f54ff-02ad-42ba-940b-a9e76fa72b17.png)
+SUBSYSTEM ASSEMBLY
+![image](https://user-images.githubusercontent.com/119513719/217027072-5068d1ab-0462-469c-9900-a4600ca76fa0.png)
+
 
                                                                 3D MODEL AND BOM
                                                                   BY SUSHRUT
