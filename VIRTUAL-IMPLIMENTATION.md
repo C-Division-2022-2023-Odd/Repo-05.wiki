@@ -85,7 +85,8 @@ SUBSYSTEM ASSEMBLY
                                                                   CIRCUIT DIAGRAM 
                                                                   BY ASHWIN TELANG
  1.FINAL CIRCUIT                                    
-![Screenshot (7)](https://user-images.githubusercontent.com/119506596/218651658-0ac587ee-da64-4d92-a52c-c54d6e9f32a5.png)
+![Screenshot_2023-01-23-16-09-29-14_40deb401b9ffe8e1df2f1cc5ba480b12](https://user-images.githubusercontent.com/119506596/222383211-cdf2de72-41f7-448c-a35a-187b8b12ed0b.jpg)
+
 
  
 2. MOTOR CIRCUIT
