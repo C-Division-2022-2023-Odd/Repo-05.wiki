@@ -89,7 +89,8 @@ SUBSYSTEM ASSEMBLY
 
  
 2. MOTOR CIRCUIT
-![Screenshot (8)](https://user-images.githubusercontent.com/119506596/218651746-e06b68aa-168c-4bf5-b2a9-7a1532532b5d.png)
+![Screenshot (2)](https://user-images.githubusercontent.com/119506596/222382700-8996f94f-cb5f-4240-afac-33098812b0da.png)
+
 
 
 3.SENSOR CIRCUIT
