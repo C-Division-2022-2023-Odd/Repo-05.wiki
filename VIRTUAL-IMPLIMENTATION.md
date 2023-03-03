@@ -63,20 +63,21 @@ SUBSYSTEM ASSEMBLY
 10)shaft 1,2&3
 ![image](https://user-images.githubusercontent.com/119615183/214106344-0adff5e8-b507-4c90-b9b6-081c2b78b632.png)
  
-11)
+11) NECK PART
 ![image](https://user-images.githubusercontent.com/119615183/214619617-af309786-832f-4eeb-843b-68afd61291d0.png)
 
-12)
+12) LEFT AND RIGHT
 ![image](https://user-images.githubusercontent.com/119615183/214632528-56163b60-e244-4ef9-824a-cc4f71fd63c7.png)
 ![image](https://user-images.githubusercontent.com/119615183/214632527-71c7dac0-b300-4d53-987b-5df598c32ab4.png)
 
 
-13)
+13) FRONT AND BACK
 ![image](https://user-images.githubusercontent.com/119615183/214629708-330d6da7-5847-4a44-be7c-c3515e4a4fa8.png)
 ![image](https://user-images.githubusercontent.com/119615183/214629751-1d215585-9aaf-46b3-a15f-4cf58d61e204.png)
 
-14)
-![image](https://user-images.githubusercontent.com/119506596/218627767-958a4ca1-e3bd-4c3a-b9db-733580854b87.png)
+14) FINAL ASSEMBLY
+![Screenshot (13)](https://user-images.githubusercontent.com/119506596/222750450-192e487e-73c9-4877-90ee-01eb43055ba6.png)
+
 
 
 
