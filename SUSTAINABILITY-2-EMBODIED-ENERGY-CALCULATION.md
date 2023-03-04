@@ -1,3 +1,19 @@
-|CONSUMEABLES | SPECIFICATIONS AS PER BOM     |QUANTITY | TOTAL    | UNIT EMBODIED ENERGY | TOTAL EMBODIED ENERGY |
-|              |LENGTH|WIDTH|HEIGHT|VOL|WEIGHT|         |VOL|WEIGHT|   MJ/m^3  |  MJ/Kg   |        MJ             |
-|--------------|------|-----|------|---|------|---------|---|-------|----------|----------|-----------------------|      
+
+
+
+CONSUMBLES | SPECIFICATION AS PER BOM |   |   |   |   |   |   | QTY | TOTAL |   | UNIT EMBODIED ENERGY |   | TOTAL  EMBODIED ENERGY |  
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+  | LENGTH(m) | WIDTH(m) | THICKNESS(m) | DIAMETER(m)/RADIUS(m) | SIDE(m) | VOLUME(m^3) | WEIGHT(kg) |   | VOLUME(m^3) | WEIGHT(kg) | MJ/m^3 | MJ/kg | MJ |  
+FOAM SHEET | 0.2 | 0.2 | 0.001 | - | - | 0.00004 | 0.0025 | 4 | 0.0002 | 0.01 | - | 85 | 0.85 |  
+FOAM SHEET | 0.25 | 0.25 | 0.008 | - | - | 0.0005 | 0.031 | 1 | 0.0005 | 0.03 | - | 85 | 2.635 |  
+FOAM SHEET | 0.45 | 0.45 | 0.008 | - | - | 0.0016 | 0.0992 | 2 | 0.0032 | 0.1984 | - | 85 | 16.864 |  
+FOAM SHEET | 0.5 | 0.5 | 0.008 | - | - | 0.002 | 0.124 | 1 | 0.002 | 0.124 | - | 85 | 10.54 |  
+L CLAMPS | - | - | - | 0.004 | 0.0127 | 0.000187 | 1.4493 | 21 | 0.0039 | 30.4353 | - | 153 | 4656.6 |  
+L CLAMPS | - | - | - | 0.004 | 0.0254 | 0.00055 | 4.2625 | 16 | 0.0088 | 68.2 | - | 153 | 10434.6 |  
+ALUMINIUM RODS | 0.03 | - | - | 0.008 | - | 0.000006 | 0.01626 | 3 | 0.000018 | 0.04878 | 515700 | 153 | 9.3169 |  
+  |   |   |   |   |   |   |   |   |   |   |   |   |   |  
+
+
+
+
+
